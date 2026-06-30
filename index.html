@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مَشْوِي | تجربة الشواء الفاخرة</title>
+    <!-- استدعاء خطوط جوجل الفخمة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <!-- ربط ملف الـ CSS الخارجي -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الهيدر الفاخر -->
+    <header id="navbar">
+        <div class="nav-container">
+            <div class="logo">مَشْوِي<span>.</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">القصة</a></li>
+                <li><a href="#menu">قائمة التوقيع</a></li>
+                <li><a href="#reserve">حجز طاولة</a></li>
+                <li><a href="#reserve" class="nav-btn">احجز الآن</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- الهيرو السينمائي -->
+    <section id="home">
+        <div class="hero-content">
+            <span>مرحباً بكم في عالم النكهة المدخنة</span>
+            <h1>فَنّ الشِّوَاء الأَصِيل</h1>
+            <p>حيث تلتقي الفخامة بأجود قطع اللحم الفاخرة المحضرة على لهب هادئ</p>
+            <a href="#reserve" class="btn-gold">احجز تجربتك الخاصة</a>
+        </div>
+    </section>
+
+    <!-- قصة البراند -->
+    <section id="about" class="container">
+        <div class="about-grid">
+            <div class="about-text">
+                <div class="section-header" style="text-align: right;">
+                    <span>عن المطعم</span>
+                    <h2>جذور الطهي الفاخر</h2>
+                </div>
+                <h3>في "مَشْوِي"، نحن لا نقدم الطعام فحسب، بل نصنع تجربة حسية متكاملة.</h3>
+                <p>تأسس مطعمنا ليكون ملاذاً لعشاق اللحوم الفاخرة. نختار قطع اللحم بعناية فائقة من سلالات ممتازة، ونتركها لتتعتّق بأسلوبنا الخاص قبل أن تُطهى على خشب البلوط الطبيعي لتكتسب تلك النكهة الدخانية الأسطورية التي تميزنا.</p>
+                <a href="#menu" class="btn-gold">اكتشف المنيو</a>
+            </div>
+            <div class="about-img-container">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800" alt="لحم فاخر مشوي" class="about-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- منيو التوقيع (Signature Menu) -->
+    <section id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span>قائمة الاختيارات الخاصة</span>
+                <h2>أطباق التوقيع الراقية</h2>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- صنف 1 -->
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=300" alt="ستيك فاخر">
+                    <div class="menu-detail">
+                        <div class="menu-title-price">
+                            <h4>توم اهوك بلاك أنجوس</h4>
+                            <span class="price">1,200 ج.م</span>
+                        </div>
+                        <p>قطعة ستيك ضخمة مع العظم، مشوية ببطء على الفحم مع زبدة الأعشاب المعتقة.</p>
+                    </div>
+                </div>
+                <!-- صنف 2 -->
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1603048588665-791ca8aea617?q=80&w=300" alt="ريش غنم">
+                    <div class="menu-detail">
+                        <div class="menu-title-price">
+                            <h4>ريش الغنم الأسترالي</h4>
+                            <span class="price">650 ج.م</span>
+                        </div>
+                        <p>ريش غنم متبلة بالروزماري وزيت الزيتون البكر، تُقدم مع هريس البطاطس بالكمأة.</p>
+                    </div>
+                </div>
+                <!-- صنف 3 -->
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=300" alt="موزة موزة">
+                    <div class="menu-detail">
+                        <div class="menu-title-price">
+                            <h4>موزة فاخرة بالدخان</h4>
+                            <span class="price">580 ج.م</span>
+                        </div>
+                        <p>موزة لحم غنم مدخنة لمدة 8 ساعات، تذوب تماماً، تُقدم فوق أرز بسمتي معتق بالمكسرات الفاخرة.</p>
+                    </div>
+                </div>
+                <!-- صنف 4 -->
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?q=80&w=300" alt="مقبلات">
+                    <div class="menu-detail">
+                        <div class="menu-title-price">
+                            <h4>مجموعة مقبلات الشيف</h4>
+                            <span class="price">290 ج.م</span>
+                        </div>
+                        <p>اختيارات الشيف الحصرية من الحمص باللحم المقدد، المتبل المدخن، والخبز الطازج من فرننا.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الحجز الملكي -->
+    <section id="reserve" class="container">
+        <div class="reserve-box">
+            <div class="section-header">
+                <span>الحجوزات الحصرية</span>
+                <h2>احجز طاولتك الخاصة</h2>
+            </div>
+            <p style="color: var(--light-gray); max-width: 600px; margin: 0 auto;">نظراً للإقبال الشديد وللحفاظ على خصوصية ضيوفنا، نوصي بشدة بالحجز المسبق لضمان تجربة مثالية.</p>
+            
+            <form class="reserve-form" id="reserveForm">
+                <input type="text" id="fullName" placeholder="الاسم الكامل" required>
+                <input type="number" id="guests" placeholder="عدد الضيوف" required min="1">
+                <input type="date" id="reserveDate" required>
+                <select id="reserveTime" required>
+                    <option value="" disabled selected>التوقيت المفصل</option>
+                    <option>عشاء مبكر (06:00 مساءً)</option>
+                    <option>الموعد الرئيسي (09:00 مساءً)</option>
+                    <option>عشاء متأخر (11:30 مساءً)</option>
+                </select>
+                <button type="submit" class="btn-gold" style="padding: 15px;">تأكيد الحجز عبر واتساب</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- الفوتر الملكي -->
+    <footer>
+        <div class="footer-logo">مَشْوِي</div>
+        <div class="footer-info">
+            <div>
+                <strong>الموقع الفاخر</strong>
+                <span>كمبوند زيزينيا، القاهرة الجديدة، مصر</span>
+            </div>
+            <div>
+                <strong>ساعات الاستقبال</strong>
+                <span>يومياً: 01:00 ظهراً - 01:00 صباحاً</span>
+            </div>
+            <div>
+                <strong>اتصال مباشر</strong>
+                <span>+20 2 8888 XXXX</span>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 مَشْوِي. تجربة ططهي حصرية ومحمية.
+        </div>
+    </footer>
+
+    <!-- ربط ملف الـ JS الخارجي -->
+    <script src="script.js" defer></script>
+</body>
+</html>
